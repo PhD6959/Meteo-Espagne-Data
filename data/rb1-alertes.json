@@ -645,6 +645,46 @@
    ]
   },
   {
+   "route": "AP-2",
+   "pk": "86.0-120.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "medium",
+   "depuis": "2026-12-01T05:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     41.518658,
+     0.041650735
+    ],
+    [
+     41.502647,
+     0.4047057
+    ]
+   ]
+  },
+  {
+   "route": "N-2",
+   "pk": "409.0-431.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "medium",
+   "depuis": "2026-12-01T05:28",
+   "province": "Huesca",
+   "coords": [
+    [
+     41.505463,
+     0.054510836
+    ],
+    [
+     41.508854,
+     0.300493
+    ]
+   ]
+  },
+  {
    "route": "N-232",
    "pk": "213.0-220.0",
    "gestion": "singleAlternateLineTraffic",
@@ -746,22 +786,6 @@
   },
   {
    "route": "N-123",
-   "pk": "",
-   "gestion": "lanesDeviated",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-09-21T11:08",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.025597,
-     0.13908309
-    ]
-   ]
-  },
-  {
-   "route": "N-123",
    "pk": "0.48-0.1",
    "gestion": "laneClosures",
    "cause": "roadMaintenance",
@@ -777,6 +801,22 @@
     [
      42.0225,
      0.13771658
+    ]
+   ]
+  },
+  {
+   "route": "N-123",
+   "pk": "",
+   "gestion": "lanesDeviated",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-09-21T11:08",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.025597,
+     0.13908309
     ]
    ]
   },
@@ -855,8 +895,28 @@
      0.2144802
     ]
    ]
+  },
+  {
+   "route": "A-2",
+   "pk": "324.0-322.5",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-01T21:10",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.679607,
+     -0.8596227
+    ],
+    [
+     41.6796,
+     -0.8776453
+    ]
+   ]
   }
  ],
- "avis_maj": "2026-12-01T02:34Z",
- "routes_maj": "2026-12-01T02:34Z"
+ "avis_maj": "2026-12-01T21:31Z",
+ "routes_maj": "2026-12-01T21:31Z"
 }
