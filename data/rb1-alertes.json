@@ -665,46 +665,6 @@
    ]
   },
   {
-   "route": "N-260a",
-   "pk": "515.0-516.0",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-05-23T10:43",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.54703,
-     -0.34909785
-    ],
-    [
-     42.53986,
-     -0.35606816
-    ]
-   ]
-  },
-  {
-   "route": "A-23",
-   "pk": "413.4-416.0",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-05-23T10:46",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.54068,
-     -0.3978
-    ],
-    [
-     42.54907,
-     -0.42510316
-    ]
-   ]
-  },
-  {
    "route": "N-330",
    "pk": "632.85-630.5",
    "gestion": "newRoadworksLayout",
@@ -741,6 +701,46 @@
     [
      42.5374,
      -0.37852547
+    ]
+   ]
+  },
+  {
+   "route": "N-260a",
+   "pk": "515.0-516.0",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-05-23T10:43",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.54703,
+     -0.34909785
+    ],
+    [
+     42.53986,
+     -0.35606816
+    ]
+   ]
+  },
+  {
+   "route": "A-23",
+   "pk": "413.4-416.0",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-05-23T10:46",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.54068,
+     -0.3978
+    ],
+    [
+     42.54907,
+     -0.42510316
     ]
    ]
   },
@@ -857,246 +857,26 @@
    ]
   },
   {
-   "route": "A-23",
-   "pk": "403.3-404.5",
-   "gestion": "laneClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
+   "route": "N-230",
+   "pk": "64.1-116.1",
+   "gestion": "_extended",
+   "cause": "roadOrCarriagewayOrLaneManagement",
+   "detail": null,
    "gravite": "unknown",
-   "depuis": "2026-12-04T08:50",
+   "depuis": "2026-12-04T17:10",
    "province": "Huesca",
    "coords": [
     [
-     42.483475,
-     -0.37534636
+     42.101807,
+     0.4849115
     ],
     [
-     42.492588,
-     -0.36674365
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "617.5-621.1",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.44417,
-     -0.39321703
-    ],
-    [
-     42.47375,
-     -0.38301522
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "623.5-622.5",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.491436,
-     -0.36864796
-    ],
-    [
-     42.48421,
-     -0.37606066
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "621.1-617.5",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.47375,
-     -0.38301522
-    ],
-    [
-     42.44417,
-     -0.39321703
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "622.5-623.5",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.48421,
-     -0.37606066
-    ],
-    [
-     42.491436,
-     -0.36864796
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "615.0-616.5",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.42269,
-     -0.39611152
-    ],
-    [
-     42.43567,
-     -0.39653024
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "616.5-615.0",
-   "gestion": "intermittentShortTermClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:51",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.43567,
-     -0.39653024
-    ],
-    [
-     42.42269,
-     -0.39611152
-    ]
-   ]
-  },
-  {
-   "route": "N-260",
-   "pk": "445.4-446.0",
-   "gestion": "singleAlternateLineTraffic",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:04",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.45277,
-     0.05649084
-    ],
-    [
-     42.457047,
-     0.051968064
-    ]
-   ]
-  },
-  {
-   "route": "N-260",
-   "pk": "446.0-445.4",
-   "gestion": "singleAlternateLineTraffic",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:05",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.457047,
-     0.051968064
-    ],
-    [
-     42.452785,
-     0.056481753
-    ]
-   ]
-  },
-  {
-   "route": "AP-2",
-   "pk": "40.4-39.4",
-   "gestion": "laneClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:33",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.523636,
-     -0.48110765
-    ],
-    [
-     41.523163,
-     -0.49285161
-    ]
-   ]
-  },
-  {
-   "route": "AP-2",
-   "pk": "33.0-30.0",
-   "gestion": "laneClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:33",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.541836,
-     -0.559997
-    ],
-    [
-     41.550407,
-     -0.59251267
-    ]
-   ]
-  },
-  {
-   "route": "N-123a",
-   "pk": "32.3-32.4",
-   "gestion": "singleAlternateLineTraffic",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-04T08:15",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.15497,
-     0.34726343
-    ],
-    [
-     42.154293,
-     0.3480548
+     42.358418,
+     0.7420689
     ]
    ]
   }
  ],
- "avis_maj": "2026-12-04T10:20Z",
- "routes_maj": "2026-12-04T10:20Z"
+ "avis_maj": "2026-12-04T19:14Z",
+ "routes_maj": "2026-12-04T19:14Z"
 }
