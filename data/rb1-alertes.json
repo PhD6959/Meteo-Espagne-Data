@@ -1,556 +1,6 @@
 {
  "avis": [
   {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de aludes de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de aludes de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de temperaturas máximas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de temperaturas mínimas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de deshielos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de deshielos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de nevadas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de nieblas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de lluvias de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de lluvias de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de tormentas de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de tormentas de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de vientos de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Centro de Huesca",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Cinco Villas de Zaragoza",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ibérica zaragozana",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
-   "zone": "Ribera del Ebro de Zaragoza",
-   "evenement": "Aviso de polvo en suspensión de nivel verde",
-   "niveau": "verde",
-   "gravite": "Minor",
-   "debut": "2026-12-15T00:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
-   "description": ""
-  },
-  {
    "zone": "Sur de Huesca",
    "evenement": "Aviso de nieblas de nivel amarillo",
    "niveau": "amarillo",
@@ -569,6 +19,566 @@
    "fin": "2026-12-14T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
    "description": "Visibilidad: 200 m."
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de nieblas de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-15T00:00:00+01:00",
+   "fin": "2026-12-15T11:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
+   "description": "Visibilidad: 200 m."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de aludes de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de aludes de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de temperaturas máximas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de temperaturas mínimas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de deshielos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de deshielos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de nevadas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de nieblas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de lluvias de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de lluvias de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de tormentas de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de tormentas de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de vientos de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Centro de Huesca",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Cinco Villas de Zaragoza",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ibérica zaragozana",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de polvo en suspensión de nivel verde",
+   "niveau": "verde",
+   "gravite": "Minor",
+   "debut": "2026-12-16T00:00:00+01:00",
+   "fin": "2026-12-16T23:59:59+01:00",
+   "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
+   "description": ""
   }
  ],
  "routes": [
@@ -610,26 +620,6 @@
   },
   {
    "route": "N-330",
-   "pk": "534.0-532.0",
-   "gestion": "carriagewayClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "highest",
-   "depuis": "2026-11-16T10:00",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.92947,
-     -0.74510217
-    ],
-    [
-     41.913383,
-     -0.7571372
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "532.0-534.0",
    "gestion": "carriagewayClosures",
    "cause": "roadMaintenance",
@@ -645,6 +635,26 @@
     [
      41.92947,
      -0.74510217
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "534.0-532.0",
+   "gestion": "carriagewayClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "highest",
+   "depuis": "2026-11-16T10:00",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.92947,
+     -0.74510217
+    ],
+    [
+     41.913383,
+     -0.7571372
     ]
    ]
   },
@@ -681,6 +691,26 @@
    ]
   },
   {
+   "route": "A-23",
+   "pk": "298.0-298.6",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "low",
+   "depuis": "2026-12-14T08:39",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.731575,
+     -0.8463898
+    ],
+    [
+     41.737087,
+     -0.8464046
+    ]
+   ]
+  },
+  {
    "route": "N-232",
    "pk": "213.0-220.0",
    "gestion": "singleAlternateLineTraffic",
@@ -702,21 +732,21 @@
   },
   {
    "route": "N-330",
-   "pk": "631.1-631.2",
-   "gestion": "laneClosures",
+   "pk": "632.85-630.5",
+   "gestion": "newRoadworksLayout",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-03-05T10:59",
+   "depuis": "2025-10-17T13:38",
    "province": "Huesca",
    "coords": [
     [
-     42.53749,
-     -0.3773081
+     42.540215,
+     -0.3969102
     ],
     [
-     42.5374,
-     -0.37852547
+     42.534897,
+     -0.37122956
     ]
    ]
   },
@@ -742,21 +772,21 @@
   },
   {
    "route": "N-330",
-   "pk": "632.85-630.5",
-   "gestion": "newRoadworksLayout",
+   "pk": "631.1-631.2",
+   "gestion": "laneClosures",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2025-10-17T13:38",
+   "depuis": "2026-03-05T10:59",
    "province": "Huesca",
    "coords": [
     [
-     42.540215,
-     -0.3969102
+     42.53749,
+     -0.3773081
     ],
     [
-     42.534897,
-     -0.37122956
+     42.5374,
+     -0.37852547
     ]
    ]
   },
@@ -782,26 +812,6 @@
   },
   {
    "route": "N-123",
-   "pk": "0.48-0.1",
-   "gestion": "laneClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-09-21T11:08",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.025623,
-     0.13911663
-    ],
-    [
-     42.0225,
-     0.13771658
-    ]
-   ]
-  },
-  {
-   "route": "N-123",
    "pk": "",
    "gestion": "lanesDeviated",
    "cause": "roadMaintenance",
@@ -817,22 +827,22 @@
    ]
   },
   {
-   "route": "A-68",
-   "pk": "224.0-225.0",
+   "route": "N-123",
+   "pk": "0.48-0.1",
    "gestion": "laneClosures",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-10-16T14:03",
-   "province": "Zaragoza",
+   "depuis": "2026-09-21T11:08",
+   "province": "Huesca",
    "coords": [
     [
-     41.579872,
-     -0.7642505
+     42.025623,
+     0.13911663
     ],
     [
-     41.58291,
-     -0.77235395
+     42.0225,
+     0.13771658
     ]
    ]
   },
@@ -853,6 +863,26 @@
     [
      41.57997,
      -0.76419955
+    ]
+   ]
+  },
+  {
+   "route": "A-68",
+   "pk": "224.0-225.0",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-10-16T14:03",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.579872,
+     -0.7642505
+    ],
+    [
+     41.58291,
+     -0.77235395
     ]
    ]
   },
@@ -893,26 +923,346 @@
    ]
   },
   {
-   "route": "N-230",
-   "pk": "116.1-64.1",
-   "gestion": "_extended",
-   "cause": "roadOrCarriagewayOrLaneManagement",
-   "detail": null,
+   "route": "A-23",
+   "pk": "403.3-404.5",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-12-13T13:10",
+   "depuis": "2026-12-14T08:33",
    "province": "Huesca",
    "coords": [
     [
-     42.358418,
-     0.7420689
+     42.483475,
+     -0.37534636
     ],
     [
-     42.101807,
-     0.4849115
+     42.492588,
+     -0.36674365
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "615.0-616.5",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.42269,
+     -0.39611152
+    ],
+    [
+     42.43567,
+     -0.39653024
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "621.1-617.5",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.47375,
+     -0.38301522
+    ],
+    [
+     42.44417,
+     -0.39321703
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "623.5-622.5",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.491436,
+     -0.36864796
+    ],
+    [
+     42.48421,
+     -0.37606066
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "622.5-623.5",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.48421,
+     -0.37606066
+    ],
+    [
+     42.491436,
+     -0.36864796
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "617.5-621.1",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.44417,
+     -0.39321703
+    ],
+    [
+     42.47375,
+     -0.38301522
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "616.5-615.0",
+   "gestion": "intermittentShortTermClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.43567,
+     -0.39653024
+    ],
+    [
+     42.42269,
+     -0.39611152
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "444.0-446.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:00",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.44369,
+     0.06764808
+    ],
+    [
+     42.457047,
+     0.051968064
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "426.0-424.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:59",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.409134,
+     0.22909458
+    ],
+    [
+     42.407284,
+     0.25069642
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "424.0-426.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:59",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.407284,
+     0.25069642
+    ],
+    [
+     42.409134,
+     0.22909458
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "380.0-378.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:59",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.487003,
+     0.5163333
+    ],
+    [
+     42.489895,
+     0.52248496
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "378.0-380.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:58",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.489895,
+     0.52248496
+    ],
+    [
+     42.487003,
+     0.5163333
+    ]
+   ]
+  },
+  {
+   "route": "N-230",
+   "pk": "89.0-33.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:58",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.15574,
+     0.6918202
+    ],
+    [
+     41.87173,
+     0.53809804
+    ]
+   ]
+  },
+  {
+   "route": "N-230",
+   "pk": "33.0-89.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:58",
+   "province": "Huesca",
+   "coords": [
+    [
+     41.87173,
+     0.53809804
+    ],
+    [
+     42.15574,
+     0.6918202
+    ]
+   ]
+  },
+  {
+   "route": "N-260",
+   "pk": "446.0-444.0",
+   "gestion": "singleAlternateLineTraffic",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T08:00",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.457047,
+     0.051968064
+    ],
+    [
+     42.44369,
+     0.06764808
+    ]
+   ]
+  },
+  {
+   "route": "AP-2",
+   "pk": "29.5-28.5",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:32",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.552982,
+     -0.59719485
+    ],
+    [
+     41.55644,
+     -0.60807043
+    ]
+   ]
+  },
+  {
+   "route": "AP-2",
+   "pk": "79.5-78.5",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-14T07:40",
+   "province": "Huesca",
+   "coords": [
+    [
+     41.513725,
+     -0.03036965
+    ],
+    [
+     41.513123,
+     -0.042276338
     ]
    ]
   }
  ],
- "avis_maj": "2026-12-13T17:59Z",
- "routes_maj": "2026-12-13T17:59Z"
+ "avis_maj": "2026-12-14T08:01Z",
+ "routes_maj": "2026-12-14T08:02Z"
 }
