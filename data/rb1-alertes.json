@@ -5,48 +5,58 @@
    "evenement": "Aviso de nieblas de nivel amarillo",
    "niveau": "amarillo",
    "gravite": "Moderate",
-   "debut": "2026-12-14T22:00:00+01:00",
-   "fin": "2026-12-15T11:59:59+01:00",
+   "debut": "2026-12-15T22:00:00+01:00",
+   "fin": "2026-12-16T11:59:59+01:00",
    "titre": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
    "description": "Visibilidad: 200 m."
   },
   {
-   "zone": "Sur de Huesca",
+   "zone": "Ribera del Ebro de Zaragoza",
    "evenement": "Aviso de nieblas de nivel amarillo",
    "niveau": "amarillo",
    "gravite": "Moderate",
    "debut": "2026-12-15T22:00:00+01:00",
-   "fin": "2026-12-15T23:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
+   "fin": "2026-12-16T11:59:59+01:00",
+   "titre": "Aviso de nieblas de nivel amarillo. Ribera del Ebro de Zaragoza",
    "description": "Visibilidad: 200 m."
   },
   {
-   "zone": "Sur de Huesca",
-   "evenement": "Aviso de nieblas de nivel amarillo",
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de nevadas de nivel amarillo",
    "niveau": "amarillo",
    "gravite": "Moderate",
-   "debut": "2026-12-16T00:00:00+01:00",
-   "fin": "2026-12-16T11:59:59+01:00",
-   "titre": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
-   "description": "Visibilidad: 200 m."
+   "debut": "2026-12-17T03:00:00+01:00",
+   "fin": "2026-12-17T17:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel amarillo. Pirineo oscense",
+   "description": "Acumulación de nieve en 24 horas: 5 cm. Estas acumulaciones se esperan a partir de unos 1300-1400 m."
   },
   {
    "zone": "Centro de Huesca",
    "evenement": "Aviso de nieblas de nivel amarillo",
    "niveau": "amarillo",
    "gravite": "Moderate",
-   "debut": "2026-12-14T22:00:00+01:00",
-   "fin": "2026-12-15T11:59:59+01:00",
+   "debut": "2026-12-15T22:00:00+01:00",
+   "fin": "2026-12-16T11:59:59+01:00",
    "titre": "Aviso de nieblas de nivel amarillo. Centro de Huesca",
    "description": "Visibilidad: 200 m."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de nevadas de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-18T03:00:00+01:00",
+   "fin": "2026-12-18T14:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel amarillo. Pirineo oscense",
+   "description": "Acumulación de nieve en 24 horas: 10 cm. Estas acumulaciones se esperan a partir de unos 1200-1300 m."
   },
   {
    "zone": "Pirineo oscense",
    "evenement": "Aviso de aludes de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de aludes de nivel verde. CCAA",
    "description": ""
   },
@@ -55,8 +65,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -65,8 +75,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -75,8 +85,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -85,8 +95,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -95,8 +105,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -105,8 +115,8 @@
    "evenement": "Aviso de temperaturas máximas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas máximas de nivel verde. CCAA",
    "description": ""
   },
@@ -115,8 +125,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -125,8 +135,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -135,8 +145,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -145,8 +155,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -155,8 +165,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -165,8 +175,8 @@
    "evenement": "Aviso de temperaturas mínimas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de temperaturas mínimas de nivel verde. CCAA",
    "description": ""
   },
@@ -175,8 +185,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -185,8 +195,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -195,8 +205,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -205,8 +215,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -215,8 +225,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -225,8 +235,8 @@
    "evenement": "Aviso de deshielos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de deshielos de nivel verde. CCAA",
    "description": ""
   },
@@ -235,8 +245,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -245,8 +255,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -255,8 +265,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -265,8 +275,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -275,8 +285,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -285,8 +295,8 @@
    "evenement": "Aviso de nevadas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nevadas de nivel verde. CCAA",
    "description": ""
   },
@@ -295,8 +305,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -305,8 +315,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -315,8 +325,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -325,8 +335,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -335,8 +345,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -345,8 +355,8 @@
    "evenement": "Aviso de nieblas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de nieblas de nivel verde. CCAA",
    "description": ""
   },
@@ -355,8 +365,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -365,8 +375,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -375,8 +385,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -385,8 +395,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -395,8 +405,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -405,8 +415,8 @@
    "evenement": "Aviso de lluvias de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de lluvias de nivel verde. CCAA",
    "description": ""
   },
@@ -415,8 +425,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -425,8 +435,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -435,8 +445,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -445,8 +455,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -455,8 +465,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -465,8 +475,8 @@
    "evenement": "Aviso de tormentas de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de tormentas de nivel verde. CCAA",
    "description": ""
   },
@@ -475,8 +485,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -485,8 +495,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -495,8 +505,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -505,8 +515,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -515,8 +525,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -525,8 +535,8 @@
    "evenement": "Aviso de vientos de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de vientos de nivel verde. CCAA",
    "description": ""
   },
@@ -535,8 +545,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   },
@@ -545,8 +555,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   },
@@ -555,8 +565,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   },
@@ -565,8 +575,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   },
@@ -575,8 +585,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   },
@@ -585,8 +595,8 @@
    "evenement": "Aviso de polvo en suspensión de nivel verde",
    "niveau": "verde",
    "gravite": "Minor",
-   "debut": "2026-12-17T00:00:00+01:00",
-   "fin": "2026-12-17T23:59:59+01:00",
+   "debut": "2026-12-18T00:00:00+01:00",
+   "fin": "2026-12-18T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
   }
@@ -630,26 +640,6 @@
   },
   {
    "route": "N-330",
-   "pk": "532.0-534.0",
-   "gestion": "carriagewayClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "highest",
-   "depuis": "2026-11-24T09:08",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.913383,
-     -0.7571372
-    ],
-    [
-     41.92947,
-     -0.74510217
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "534.0-532.0",
    "gestion": "carriagewayClosures",
    "cause": "roadMaintenance",
@@ -665,6 +655,26 @@
     [
      41.913383,
      -0.7571372
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "532.0-534.0",
+   "gestion": "carriagewayClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "highest",
+   "depuis": "2026-11-24T09:08",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.913383,
+     -0.7571372
+    ],
+    [
+     41.92947,
+     -0.74510217
     ]
    ]
   },
@@ -722,26 +732,6 @@
   },
   {
    "route": "N-330",
-   "pk": "632.85-630.5",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2025-10-17T13:38",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.540215,
-     -0.3969102
-    ],
-    [
-     42.534897,
-     -0.37122956
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "631.1-631.2",
    "gestion": "laneClosures",
    "cause": "roadMaintenance",
@@ -761,22 +751,22 @@
    ]
   },
   {
-   "route": "N-260a",
-   "pk": "515.0-516.0",
+   "route": "N-330",
+   "pk": "632.85-630.5",
    "gestion": "newRoadworksLayout",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-05-23T10:43",
+   "depuis": "2025-10-17T13:38",
    "province": "Huesca",
    "coords": [
     [
-     42.54703,
-     -0.34909785
+     42.540215,
+     -0.3969102
     ],
     [
-     42.53986,
-     -0.35606816
+     42.534897,
+     -0.37122956
     ]
    ]
   },
@@ -801,18 +791,22 @@
    ]
   },
   {
-   "route": "N-123",
-   "pk": "",
-   "gestion": "lanesDeviated",
+   "route": "N-260a",
+   "pk": "515.0-516.0",
+   "gestion": "newRoadworksLayout",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-09-21T11:08",
+   "depuis": "2026-05-23T10:43",
    "province": "Huesca",
    "coords": [
     [
-     42.025597,
-     0.13908309
+     42.54703,
+     -0.34909785
+    ],
+    [
+     42.53986,
+     -0.35606816
     ]
    ]
   },
@@ -837,22 +831,18 @@
    ]
   },
   {
-   "route": "A-68",
-   "pk": "225.0-224.0",
-   "gestion": "laneClosures",
+   "route": "N-123",
+   "pk": "",
+   "gestion": "lanesDeviated",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-11-04T16:45",
-   "province": "Zaragoza",
+   "depuis": "2026-09-21T11:08",
+   "province": "Huesca",
    "coords": [
     [
-     41.58291,
-     -0.77235395
-    ],
-    [
-     41.57997,
-     -0.76419955
+     42.025597,
+     0.13908309
     ]
    ]
   },
@@ -873,6 +863,26 @@
     [
      41.58291,
      -0.77235395
+    ]
+   ]
+  },
+  {
+   "route": "A-68",
+   "pk": "225.0-224.0",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-11-04T16:45",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.58291,
+     -0.77235395
+    ],
+    [
+     41.57997,
+     -0.76419955
     ]
    ]
   },
@@ -911,8 +921,44 @@
      0.2144802
     ]
    ]
+  },
+  {
+   "route": "Z-40",
+   "pk": "",
+   "gestion": "laneClosures",
+   "cause": "vehicleObstruction",
+   "detail": null,
+   "gravite": "unknown",
+   "depuis": "2026-12-15T13:07",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.606976,
+     -0.908043
+    ]
+   ]
+  },
+  {
+   "route": "A-2",
+   "pk": "320.3-320.8",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-15T21:41",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.681065,
+     -0.9040122
+    ],
+    [
+     41.680153,
+     -0.89805704
+    ]
+   ]
   }
  ],
- "avis_maj": "2026-12-15T05:20Z",
- "routes_maj": "2026-12-15T05:20Z"
+ "avis_maj": "2026-12-16T01:23Z",
+ "routes_maj": "2026-12-16T01:23Z"
 }
