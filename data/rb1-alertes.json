@@ -612,16 +612,6 @@
   },
   {
    "zone": "Pirineo oscense",
-   "evenement": "Aviso de nevadas de nivel amarillo",
-   "niveau": "amarillo",
-   "gravite": "Moderate",
-   "debut": "2026-12-21T08:00:00+01:00",
-   "fin": "2026-12-21T11:59:59+01:00",
-   "titre": "Aviso de nevadas de nivel amarillo. Pirineo oscense",
-   "description": "Acumulación de nieve en 24 horas: 5 cm. Ventisca asociada. En todo el período se pueden acumular hasta 40 cm localmente."
-  },
-  {
-   "zone": "Pirineo oscense",
    "evenement": "Aviso de vientos de nivel amarillo",
    "niveau": "amarillo",
    "gravite": "Moderate",
@@ -629,6 +619,36 @@
    "fin": "2026-12-21T07:59:59+01:00",
    "titre": "Aviso de vientos de nivel amarillo. Pirineo oscense",
    "description": "Rachas máximas: 80 km/h. Viento del noroeste, afectando a zonas altas."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de aludes de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-20T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00",
+   "titre": "Aviso de aludes de nivel amarillo. Pirineo oscense",
+   "description": "Nivel de peligro 4. El aviso se refiere al noroeste del Pirineo oscense."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de aludes de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-21T00:00:00+01:00",
+   "fin": "2026-12-21T23:59:59+01:00",
+   "titre": "Aviso de aludes de nivel amarillo. Pirineo oscense",
+   "description": "Nivel de peligro 4. El aviso se refiere al noroeste del Pirineo oscense."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de nevadas de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-21T08:00:00+01:00",
+   "fin": "2026-12-21T11:59:59+01:00",
+   "titre": "Aviso de nevadas de nivel amarillo. Pirineo oscense",
+   "description": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve entre 900 y 1100 m. Esta acumulación se espera por encima de 1100-1300 m. Ventisca asociada. En todo el período se pueden acumular hasta 40 cm localmente."
   }
  ],
  "routes": [
@@ -781,26 +801,6 @@
    ]
   },
   {
-   "route": "N-260a",
-   "pk": "515.0-516.0",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-05-23T10:43",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.54703,
-     -0.34909785
-    ],
-    [
-     42.53986,
-     -0.35606816
-    ]
-   ]
-  },
-  {
    "route": "A-23",
    "pk": "413.4-416.0",
    "gestion": "newRoadworksLayout",
@@ -817,6 +817,26 @@
     [
      42.54907,
      -0.42510316
+    ]
+   ]
+  },
+  {
+   "route": "N-260a",
+   "pk": "515.0-516.0",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-05-23T10:43",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.54703,
+     -0.34909785
+    ],
+    [
+     42.53986,
+     -0.35606816
     ]
    ]
   },
@@ -951,8 +971,28 @@
      -0.22559185
     ]
    ]
+  },
+  {
+   "route": "A-23",
+   "pk": "301.6-301.63",
+   "gestion": "laneClosures",
+   "cause": "obstruction",
+   "detail": null,
+   "gravite": "unknown",
+   "depuis": "2026-12-19T18:52",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.761284,
+     -0.8340601
+    ],
+    [
+     41.761505,
+     -0.83411247
+    ]
+   ]
   }
  ],
- "avis_maj": "2026-12-19T14:19Z",
- "routes_maj": "2026-12-19T14:19Z"
+ "avis_maj": "2026-12-19T18:35Z",
+ "routes_maj": "2026-12-19T18:36Z"
 }
