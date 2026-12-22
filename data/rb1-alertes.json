@@ -11,16 +11,6 @@
    "description": "Acumulación de nieve en 24 horas: 20 cm. Cota de nieve entre 800 y 1000 m. Esta acumulación se espera por encima de 900-1100 m. Ventisca asociada."
   },
   {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de vientos de nivel amarillo",
-   "niveau": "amarillo",
-   "gravite": "Moderate",
-   "debut": "2026-12-22T12:00:00+01:00",
-   "fin": "2026-12-22T23:59:59+01:00",
-   "titre": "Aviso de vientos de nivel amarillo. Pirineo oscense",
-   "description": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas."
-  },
-  {
    "zone": "Sur de Huesca",
    "evenement": "Aviso de vientos de nivel amarillo",
    "niveau": "amarillo",
@@ -39,26 +29,6 @@
    "fin": "2026-12-22T17:59:59+01:00",
    "titre": "Aviso de vientos de nivel amarillo. Ribera del Ebro de Zaragoza",
    "description": "Rachas máximas: 70 km/h. Viento del noroeste."
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de temperaturas mínimas de nivel amarillo",
-   "niveau": "amarillo",
-   "gravite": "Moderate",
-   "debut": "2026-12-23T00:00:00+01:00",
-   "fin": "2026-12-23T08:59:59+01:00",
-   "titre": "Aviso de temperaturas mínimas de nivel amarillo. Pirineo oscense",
-   "description": "Temperatura mínima: -6 ºC."
-  },
-  {
-   "zone": "Pirineo oscense",
-   "evenement": "Aviso de vientos de nivel amarillo",
-   "niveau": "amarillo",
-   "gravite": "Moderate",
-   "debut": "2026-12-23T00:00:00+01:00",
-   "fin": "2026-12-23T05:59:59+01:00",
-   "titre": "Aviso de vientos de nivel amarillo. Pirineo oscense",
-   "description": "Rachas máximas: 80 km/h. Viento del norte."
   },
   {
    "zone": "Pirineo oscense",
@@ -609,6 +579,26 @@
    "fin": "2026-12-24T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de temperaturas mínimas de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-23T00:00:00+01:00",
+   "fin": "2026-12-23T08:59:59+01:00",
+   "titre": "Aviso de temperaturas mínimas de nivel amarillo. Pirineo oscense",
+   "description": "Temperatura mínima: -6 ºC."
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de vientos de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-22T12:00:00+01:00",
+   "fin": "2026-12-23T05:59:59+01:00",
+   "titre": "Aviso de vientos de nivel amarillo. Pirineo oscense",
+   "description": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas."
   }
  ],
  "routes": [
@@ -650,26 +640,6 @@
   },
   {
    "route": "N-330",
-   "pk": "532.0-534.0",
-   "gestion": "carriagewayClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "highest",
-   "depuis": "2026-11-24T09:08",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.913383,
-     -0.7571372
-    ],
-    [
-     41.92947,
-     -0.74510217
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "534.0-532.0",
    "gestion": "carriagewayClosures",
    "cause": "roadMaintenance",
@@ -685,6 +655,26 @@
     [
      41.913383,
      -0.7571372
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "532.0-534.0",
+   "gestion": "carriagewayClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "highest",
+   "depuis": "2026-11-24T09:08",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.913383,
+     -0.7571372
+    ],
+    [
+     41.92947,
+     -0.74510217
     ]
    ]
   },
@@ -717,46 +707,6 @@
     [
      42.403313,
      -0.24641812
-    ]
-   ]
-  },
-  {
-   "route": "A-1205",
-   "pk": "6.0-14.0",
-   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
-   "cause": "poorEnvironment",
-   "detail": null,
-   "gravite": "high",
-   "depuis": "2026-12-20T14:25",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.53043,
-     -0.5583438
-    ],
-    [
-     42.48851,
-     -0.56556576
-    ]
-   ]
-  },
-  {
-   "route": "A-1205",
-   "pk": "14.0-22.0",
-   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
-   "cause": "poorEnvironment",
-   "detail": null,
-   "gravite": "high",
-   "depuis": "2026-12-20T14:25",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.48851,
-     -0.56556576
-    ],
-    [
-     42.45219,
-     -0.6149304
     ]
    ]
   },
@@ -801,6 +751,46 @@
    ]
   },
   {
+   "route": "A-1205",
+   "pk": "6.0-14.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "high",
+   "depuis": "2026-12-20T14:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.53043,
+     -0.5583438
+    ],
+    [
+     42.48851,
+     -0.56556576
+    ]
+   ]
+  },
+  {
+   "route": "A-1205",
+   "pk": "14.0-22.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "high",
+   "depuis": "2026-12-20T14:25",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.48851,
+     -0.56556576
+    ],
+    [
+     42.45219,
+     -0.6149304
+    ]
+   ]
+  },
+  {
    "route": "A-2205",
    "pk": "0.0-34.81",
    "gestion": "doNotUseSpecifiedLanesOrCarriageways",
@@ -1041,62 +1031,42 @@
    ]
   },
   {
-   "route": "N-260",
-   "pk": "360.0-395.0",
+   "route": "N-260a",
+   "pk": "480.0-495.0",
    "gestion": "doNotUseSpecifiedLanesOrCarriageways",
    "cause": "poorEnvironment",
    "detail": null,
    "gravite": "high",
-   "depuis": "2026-12-22T05:11",
+   "depuis": "2026-12-22T10:58",
    "province": "Huesca",
    "coords": [
     [
-     42.45295,
-     0.66216993
+     42.61303,
+     -0.12020929
     ],
     [
-     42.465385,
-     0.4197687
+     42.62898,
+     -0.23241362
     ]
    ]
   },
   {
-   "route": "N-260",
-   "pk": "360.0-395.0",
+   "route": "N-260a",
+   "pk": "480.0-495.0",
    "gestion": "doNotUseSpecifiedLanesOrCarriageways",
    "cause": "poorEnvironment",
    "detail": null,
    "gravite": "high",
-   "depuis": "2026-12-22T05:11",
+   "depuis": "2026-12-22T10:58",
    "province": "Huesca",
    "coords": [
     [
-     42.45295,
-     0.66216993
+     42.61303,
+     -0.12020929
     ],
     [
-     42.465385,
-     0.4197687
-    ]
-   ]
-  },
-  {
-   "route": "A-2617",
-   "pk": "0.0-12.0",
-   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
-   "cause": "poorEnvironment",
-   "detail": null,
-   "gravite": "high",
-   "depuis": "2026-12-22T06:23",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.61766,
-     0.53594
-    ],
-    [
-     42.562904,
-     0.56859124
+     42.62898,
+     -0.23241362
     ]
    ]
   },
@@ -1121,42 +1091,22 @@
    ]
   },
   {
-   "route": "A-1205",
-   "pk": "0.0-14.0",
+   "route": "A-2617",
+   "pk": "0.0-12.0",
    "gestion": "doNotUseSpecifiedLanesOrCarriageways",
    "cause": "poorEnvironment",
    "detail": null,
    "gravite": "high",
-   "depuis": "2026-12-22T06:26",
+   "depuis": "2026-12-22T06:23",
    "province": "Huesca",
    "coords": [
     [
-     42.56626,
-     -0.55451
+     42.61766,
+     0.53594
     ],
     [
-     42.48851,
-     -0.56556576
-    ]
-   ]
-  },
-  {
-   "route": "A-1205",
-   "pk": "0.0-14.0",
-   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
-   "cause": "poorEnvironment",
-   "detail": null,
-   "gravite": "high",
-   "depuis": "2026-12-22T06:26",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.56626,
-     -0.55451
-    ],
-    [
-     42.48851,
-     -0.56556576
+     42.562904,
+     0.56859124
     ]
    ]
   },
@@ -1281,22 +1231,62 @@
    ]
   },
   {
-   "route": "A-1602",
-   "pk": "0.0-2.0",
+   "route": "A-1603",
+   "pk": "0.0-10.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "high",
+   "depuis": "2026-12-22T11:29",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.48123,
+     -0.5816707
+    ],
+    [
+     42.50657,
+     -0.6578563
+    ]
+   ]
+  },
+  {
+   "route": "A-1603",
+   "pk": "0.0-10.0",
+   "gestion": "doNotUseSpecifiedLanesOrCarriageways",
+   "cause": "poorEnvironment",
+   "detail": null,
+   "gravite": "high",
+   "depuis": "2026-12-22T11:29",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.48123,
+     -0.5816707
+    ],
+    [
+     42.50657,
+     -0.6578563
+    ]
+   ]
+  },
+  {
+   "route": "A-1205",
+   "pk": "0.0-14.0",
    "gestion": "doNotUseSpecifiedLanesOrCarriageways",
    "cause": "poorEnvironment",
    "detail": null,
    "gravite": "medium",
-   "depuis": "2026-12-22T06:36",
+   "depuis": "2026-12-22T12:14",
    "province": "Huesca",
    "coords": [
     [
-     42.59851,
-     -0.85168964
+     42.56626,
+     -0.55451
     ],
     [
-     42.609314,
-     -0.8356159
+     42.48851,
+     -0.56556576
     ]
    ]
   },
@@ -1341,6 +1331,46 @@
    ]
   },
   {
+   "route": "N-330",
+   "pk": "632.85-630.5",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2025-10-17T13:38",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.540215,
+     -0.3969102
+    ],
+    [
+     42.534897,
+     -0.37122956
+    ]
+   ]
+  },
+  {
+   "route": "N-260a",
+   "pk": "515.0-516.0",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-05-23T10:43",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.54703,
+     -0.34909785
+    ],
+    [
+     42.53986,
+     -0.35606816
+    ]
+   ]
+  },
+  {
    "route": "A-23",
    "pk": "413.4-416.0",
    "gestion": "newRoadworksLayout",
@@ -1377,46 +1407,6 @@
     [
      42.5374,
      -0.37852547
-    ]
-   ]
-  },
-  {
-   "route": "N-260a",
-   "pk": "515.0-516.0",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-05-23T10:43",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.54703,
-     -0.34909785
-    ],
-    [
-     42.53986,
-     -0.35606816
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
-   "pk": "632.85-630.5",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2025-10-17T13:38",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.540215,
-     -0.3969102
-    ],
-    [
-     42.534897,
-     -0.37122956
     ]
    ]
   },
@@ -1495,28 +1485,8 @@
      0.2144802
     ]
    ]
-  },
-  {
-   "route": "A-23",
-   "pk": "305.9-305.35",
-   "gestion": "laneClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-12-22T08:37",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.798122,
-     -0.82535625
-    ],
-    [
-     41.793133,
-     -0.82626694
-    ]
-   ]
   }
  ],
- "avis_maj": "2026-12-22T09:09Z",
- "routes_maj": "2026-12-22T09:09Z"
+ "avis_maj": "2026-12-22T16:57Z",
+ "routes_maj": "2026-12-22T16:57Z"
 }
