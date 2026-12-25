@@ -549,6 +549,36 @@
    "fin": "2026-12-27T23:59:59+01:00",
    "titre": "Aviso de polvo en suspensión de nivel verde. CCAA",
    "description": ""
+  },
+  {
+   "zone": "Pirineo oscense",
+   "evenement": "Aviso de vientos de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-27T09:00:00+01:00",
+   "fin": "2026-12-27T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel amarillo. Pirineo oscense",
+   "description": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas."
+  },
+  {
+   "zone": "Sur de Huesca",
+   "evenement": "Aviso de vientos de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-27T12:00:00+01:00",
+   "fin": "2026-12-27T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel amarillo. Sur de Huesca",
+   "description": "Rachas máximas: 70 km/h. Viento del noroeste."
+  },
+  {
+   "zone": "Ribera del Ebro de Zaragoza",
+   "evenement": "Aviso de vientos de nivel amarillo",
+   "niveau": "amarillo",
+   "gravite": "Moderate",
+   "debut": "2026-12-27T12:00:00+01:00",
+   "fin": "2026-12-27T23:59:59+01:00",
+   "titre": "Aviso de vientos de nivel amarillo. Ribera del Ebro de Zaragoza",
+   "description": "Rachas máximas: 70 km/h. Viento del noroeste."
   }
  ],
  "routes": [
@@ -590,26 +620,6 @@
   },
   {
    "route": "N-330",
-   "pk": "532.0-534.0",
-   "gestion": "carriagewayClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "highest",
-   "depuis": "2026-11-24T09:08",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.913383,
-     -0.7571372
-    ],
-    [
-     41.92947,
-     -0.74510217
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "534.0-532.0",
    "gestion": "carriagewayClosures",
    "cause": "roadMaintenance",
@@ -625,6 +635,26 @@
     [
      41.913383,
      -0.7571372
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "532.0-534.0",
+   "gestion": "carriagewayClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "highest",
+   "depuis": "2026-11-24T09:08",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.913383,
+     -0.7571372
+    ],
+    [
+     41.92947,
+     -0.74510217
     ]
    ]
   },
@@ -701,26 +731,6 @@
    ]
   },
   {
-   "route": "A-23",
-   "pk": "413.4-416.0",
-   "gestion": "newRoadworksLayout",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "unknown",
-   "depuis": "2026-05-23T10:46",
-   "province": "Huesca",
-   "coords": [
-    [
-     42.54068,
-     -0.3978
-    ],
-    [
-     42.54907,
-     -0.42510316
-    ]
-   ]
-  },
-  {
    "route": "N-330",
    "pk": "632.85-630.5",
    "gestion": "newRoadworksLayout",
@@ -737,6 +747,26 @@
     [
      42.534897,
      -0.37122956
+    ]
+   ]
+  },
+  {
+   "route": "A-23",
+   "pk": "413.4-416.0",
+   "gestion": "newRoadworksLayout",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-05-23T10:46",
+   "province": "Huesca",
+   "coords": [
+    [
+     42.54068,
+     -0.3978
+    ],
+    [
+     42.54907,
+     -0.42510316
     ]
    ]
   },
@@ -835,8 +865,48 @@
      0.2144802
     ]
    ]
+  },
+  {
+   "route": "A-2",
+   "pk": "330.94-331.0",
+   "gestion": "laneClosures",
+   "cause": "vehicleObstruction",
+   "detail": null,
+   "gravite": "unknown",
+   "depuis": "2026-12-25T19:51",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.658287,
+     -0.7816711
+    ],
+    [
+     41.65806,
+     -0.78101134
+    ]
+   ]
+  },
+  {
+   "route": "A-2",
+   "pk": "329.95-330.0",
+   "gestion": "laneClosures",
+   "cause": "vehicleObstruction",
+   "detail": null,
+   "gravite": "unknown",
+   "depuis": "2026-12-25T20:19",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.662136,
+     -0.7925112
+    ],
+    [
+     41.661945,
+     -0.79196954
+    ]
+   ]
   }
  ],
- "avis_maj": "2026-12-25T14:53Z",
- "routes_maj": "2026-12-25T14:53Z"
+ "avis_maj": "2026-12-25T20:38Z",
+ "routes_maj": "2026-12-25T20:39Z"
 }
