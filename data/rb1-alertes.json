@@ -741,22 +741,22 @@
    ]
   },
   {
-   "route": "A-23",
-   "pk": "413.4-416.0",
+   "route": "N-260a",
+   "pk": "515.0-516.0",
    "gestion": "newRoadworksLayout",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-05-23T10:46",
+   "depuis": "2026-05-23T10:43",
    "province": "Huesca",
    "coords": [
     [
-     42.54068,
-     -0.3978
+     42.54703,
+     -0.34909785
     ],
     [
-     42.54907,
-     -0.42510316
+     42.53986,
+     -0.35606816
     ]
    ]
   },
@@ -781,22 +781,22 @@
    ]
   },
   {
-   "route": "N-260a",
-   "pk": "515.0-516.0",
+   "route": "A-23",
+   "pk": "413.4-416.0",
    "gestion": "newRoadworksLayout",
    "cause": "roadMaintenance",
    "detail": "roadworks",
    "gravite": "unknown",
-   "depuis": "2026-05-23T10:43",
+   "depuis": "2026-05-23T10:46",
    "province": "Huesca",
    "coords": [
     [
-     42.54703,
-     -0.34909785
+     42.54068,
+     -0.3978
     ],
     [
-     42.53986,
-     -0.35606816
+     42.54907,
+     -0.42510316
     ]
    ]
   },
@@ -875,24 +875,8 @@
      0.2144802
     ]
    ]
-  },
-  {
-   "route": "Z-40",
-   "pk": "",
-   "gestion": "laneClosures",
-   "cause": "vehicleObstruction",
-   "detail": null,
-   "gravite": "unknown",
-   "depuis": "2026-12-26T02:17",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.606113,
-     -0.88533103
-    ]
-   ]
   }
  ],
- "avis_maj": "2026-12-26T01:19Z",
- "routes_maj": "2026-12-26T01:19Z"
+ "avis_maj": "2026-12-26T07:23Z",
+ "routes_maj": "2026-12-26T07:24Z"
 }
