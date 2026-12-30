@@ -610,26 +610,6 @@
   },
   {
    "route": "N-330",
-   "pk": "534.0-532.0",
-   "gestion": "carriagewayClosures",
-   "cause": "roadMaintenance",
-   "detail": "roadworks",
-   "gravite": "highest",
-   "depuis": "2026-11-16T10:00",
-   "province": "Zaragoza",
-   "coords": [
-    [
-     41.92947,
-     -0.74510217
-    ],
-    [
-     41.913383,
-     -0.7571372
-    ]
-   ]
-  },
-  {
-   "route": "N-330",
    "pk": "532.0-534.0",
    "gestion": "carriagewayClosures",
    "cause": "roadMaintenance",
@@ -645,6 +625,26 @@
     [
      41.92947,
      -0.74510217
+    ]
+   ]
+  },
+  {
+   "route": "N-330",
+   "pk": "534.0-532.0",
+   "gestion": "carriagewayClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "highest",
+   "depuis": "2026-11-16T10:00",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.92947,
+     -0.74510217
+    ],
+    [
+     41.913383,
+     -0.7571372
     ]
    ]
   },
@@ -855,8 +855,68 @@
      0.2144802
     ]
    ]
+  },
+  {
+   "route": "N-330",
+   "pk": "503.0-503.5",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-30T08:54",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.681965,
+     -0.87612826
+    ],
+    [
+     41.68467,
+     -0.87419784
+    ]
+   ]
+  },
+  {
+   "route": "AP-2",
+   "pk": "28.1-28.0",
+   "gestion": "narrowLanes",
+   "cause": "vehicleObstruction",
+   "detail": null,
+   "gravite": "unknown",
+   "depuis": "2026-12-30T09:32",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.557777,
+     -0.61260325
+    ],
+    [
+     41.558216,
+     -0.61366564
+    ]
+   ]
+  },
+  {
+   "route": "AP-2",
+   "pk": "65.8-66.8",
+   "gestion": "laneClosures",
+   "cause": "roadMaintenance",
+   "detail": "roadworks",
+   "gravite": "unknown",
+   "depuis": "2026-12-30T10:26",
+   "province": "Zaragoza",
+   "coords": [
+    [
+     41.525707,
+     -0.18867554
+    ],
+    [
+     41.524616,
+     -0.17697845
+    ]
+   ]
   }
  ],
- "avis_maj": "2026-12-30T01:56Z",
- "routes_maj": "2026-12-30T01:56Z"
+ "avis_maj": "2026-12-30T09:32Z",
+ "routes_maj": "2026-12-30T09:32Z"
 }
