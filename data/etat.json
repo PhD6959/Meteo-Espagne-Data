@@ -1,6 +1,12 @@
 {
- "derniere_execution": "2026-12-31T06:49Z",
- "erreurs": [],
- "derniere_execution_horaire": "2026-12-31T06:49Z",
- "erreurs_horaire": []
+ "derniere_execution": "2026-12-31T22:11Z",
+ "erreurs": [
+  "Observations horaires AEMET : toutes stations : HTTPSConnectionPool(host='opendata.aemet.es', port=443): Read timed out. (read timeout=30) ; repli station par station : aucune réponse",
+  "Avis AEMET : 502 Server Error: Bad Gateway for url: https://opendata.aemet.es/opendata/api/avisos_cap/ultimoelaborado/area/62",
+  "AEMET toutes stations : HTTPSConnectionPool(host='opendata.aemet.es', port=443): Read timed out. (read timeout=30)"
+ ],
+ "derniere_execution_horaire": "2026-12-31T22:11Z",
+ "erreurs_horaire": [
+  "Observations horaires AEMET : toutes stations : HTTPSConnectionPool(host='opendata.aemet.es', port=443): Read timed out. (read timeout=30) ; repli station par station : aucune réponse"
+ ]
 }
